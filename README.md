@@ -27,6 +27,11 @@ The analysis is presented in two interactive dashboards (Power BI and Excel) and
 - [`01_cleaning.sql`](01_cleaning.sql): Data cleaning scripts.
 - [`02_EDA.sql`](02_EDA.sql): Exploratory data analysis queries.
 - [`03_data_quality.sql`](03_data_quality.sql): Data quality checks.
+
+## 👩‍💻 Author
+**Aisha** — Data Analyst Portfolio
+
+[LinkedIn](https://linkedin.com/in/aisha-s-alghamdi)
 - [`telco_churn_report.md`](telco_churn_report.md): Full analysis report with findings and recommendations.
 - [`power_bi_dashboard.pbix`](power_bi_dashboard.pbix): Power BI interactive dashboard.
 - [`excel_dashboard.xlsx`](excel_dashboard.xlsx): Excel dashboard (PivotTables, PivotCharts, and Slicers).
